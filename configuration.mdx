@@ -1,0 +1,159 @@
+---
+title: Configuration
+description: Learn how to configure and customize your Rajesh Kalavakunta Documentation space
+---
+
+## Basic Settings
+
+You configure fundamental aspects of your documentation space to match your project requirements. These settings establish the foundation for your documentation environment.
+
+<Steps>
+  <Step title="Access Settings" icon="settings">
+    You navigate to the settings section from the main dashboard.
+  </Step>
+  <Step title="Update Profile" icon="user">
+    You modify your profile information and preferences.
+  </Step>
+  <Step title="Configure Project" icon="folder">
+    You adjust project-specific settings and options.
+  </Step>
+</Steps>
+
+## Branding and Appearance
+
+You customize the visual appearance of your documentation to align with your brand identity. The platform offers various customization options.
+
+<Tabs>
+  <Tab title="Colors" icon="palette">
+    You select color schemes that match your organization's branding.
+
+    <CodeGroup tabs="CSS,JavaScript">
+      ```css
+      /* Custom CSS for branding */
+      .documentation-header {
+        background-color: #3B82F6;
+        color: white;
+      }
+      ```
+      ```javascript
+      // Apply custom theme
+      const theme = {
+        primaryColor: '#3B82F6',
+        secondaryColor: '#64748B'
+      };
+      applyTheme(theme);
+      ```
+    </CodeGroup>
+  </Tab>
+  <Tab title="Layout" icon="layout">
+    You configure page layouts and navigation structures.
+
+    <Columns cols={2}>
+      <Card title="Sidebar" icon="sidebar" href="#sidebar-config">
+        Customize sidebar navigation and menu items.
+      </Card>
+      <Card title="Header" icon="header" href="#header-config">
+        Configure header elements and branding.
+      </Card>
+    </Columns>
+  </Tab>
+</Tabs>
+
+## User Management
+
+You manage users and permissions within your documentation space. Proper user management ensures secure and controlled access.
+
+<ExpandableGroup>
+  <Expandable title="Adding Users" default-open="true">
+    You invite team members to collaborate on documentation projects.
+
+    <Request tabs="API,cURL">
+      ```javascript
+      fetch('/api/users/invite', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          email: 'user@example.com',
+          role: 'editor'
+        })
+      });
+      ```
+      ```bash
+      curl -X POST /api/users/invite \
+        -H "Content-Type: application/json" \
+        -d '{"email":"user@example.com","role":"editor"}'
+      ```
+    </Request>
+  </Expandable>
+  <Expandable title="Permission Levels" default-open="false">
+    You assign appropriate permission levels based on user roles and responsibilities.
+
+    | Role | Permissions | Description |
+    |------|-------------|-------------|
+    | Viewer | Read access | Can view documentation only |
+    | Editor | Read + edit | Can modify content and structure |
+    | Admin | Full access | Complete control over the space |
+  </Expandable>
+</ExpandableGroup>
+
+## Integrations
+
+You connect your documentation space with external tools and services. Integrations enhance functionality and workflow efficiency.
+
+<Callout kind="tip">Configure integrations to automate documentation updates and sync with your development workflow.</Callout>
+
+## Advanced Configuration
+
+You access advanced settings for fine-tuning your documentation environment. These options provide greater control over platform behavior.
+
+<Expandable title="API Settings" default-open="false">
+  You configure API-related settings for programmatic access and automation.
+
+  ```javascript
+  const config = {
+    apiKey: 'your-api-key',
+    baseUrl: 'https://api.example.com',
+    timeout: 30000
+  };
+  initializeAPI(config);
+  ```
+</Expandable>
+
+## Backup and Recovery
+
+You set up backup procedures to protect your documentation against data loss. Regular backups ensure business continuity.
+
+<Steps>
+  <Step title="Schedule Backups" icon="clock">
+    You configure automatic backup schedules for your documentation.
+  </Step>
+  <Step title="Test Recovery" icon="refresh-cw">
+    You verify backup integrity by performing test restorations.
+  </Step>
+  <Step title="Monitor Status" icon="eye">
+    You monitor backup status and receive alerts for any issues.
+  </Step>
+</Steps>
+
+## Performance Optimization
+
+You optimize your documentation space for better performance and user experience. Performance tuning ensures fast loading and smooth operation.
+
+| Optimization | Impact | Implementation |
+|--------------|--------|----------------|
+| Image compression | Faster loading | Automatic on upload |
+| Caching | Reduced latency | CDN integration |
+| Lazy loading | Better UX | Enabled by default |
+
+## Security Settings
+
+You configure security measures to protect your documentation and user data. Security settings help maintain compliance and prevent unauthorized access.
+
+<ExpandableGroup>
+  <Expandable title="Authentication" default-open="true">
+    You set up authentication methods including SSO and multi-factor authentication.
+  </Expandable>
+  <Expandable title="Access Controls" default-open="false">
+    You define granular access controls for different user groups and content areas.
+  </Expandable>
+</ExpandableGroup>

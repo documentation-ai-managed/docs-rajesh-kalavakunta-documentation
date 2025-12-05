@@ -1,0 +1,126 @@
+---
+title: Getting Started
+description: Step-by-step guide to setting up and using Rajesh Kalavakunta Documentation
+---
+
+## Account Setup
+
+You begin by creating your account and accessing your documentation space. The platform provides a straightforward registration process that gets you started quickly.
+
+<Steps>
+  <Step title="Register" icon="user-plus">
+    You visit the platform and complete the registration form with your email address and basic information.
+  </Step>
+  <Step title="Verify Email" icon="mail">
+    You check your email for a verification link and click it to activate your account.
+  </Step>
+  <Step title="Login" icon="log-in">
+    You return to the platform and log in with your credentials to access your documentation space.
+  </Step>
+</Steps>
+
+## Creating Your First Project
+
+Once logged in, you create your first documentation project. This establishes the foundation for organizing your documentation.
+
+<Tabs>
+  <Tab title="Web Interface" icon="monitor">
+    You use the web dashboard to create projects through the user interface.
+
+    <CodeGroup tabs="JavaScript,Python">
+      ```javascript
+      // Example API call to create project
+      const project = {
+        name: 'My Documentation',
+        description: 'Project documentation'
+      };
+      fetch('/api/projects', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(project)
+      });
+      ```
+      ```python
+      import requests
+      project = {
+        'name': 'My Documentation',
+        'description': 'Project documentation'
+      }
+      response = requests.post('/api/projects', json=project)
+      ```
+    </CodeGroup>
+  </Tab>
+  <Tab title="API" icon="code">
+    You interact with the platform programmatically using REST APIs for automation.
+
+    <Request tabs="cURL,JavaScript">
+      ```bash
+      curl -X POST /api/projects \
+        -H "Content-Type: application/json" \
+        -d '{"name":"My Project","description":"Project docs"}'
+      ```
+      ```javascript
+      fetch('/api/projects', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: 'My Project',
+          description: 'Project docs'
+        })
+      });
+      ```
+    </Request>
+  </Tab>
+</Tabs>
+
+## Adding Documentation Pages
+
+You populate your project with documentation pages. The platform supports various content types and formatting options.
+
+<Columns cols={2}>
+  <Card title="Create Pages" icon="file-plus" href="#create-pages">
+    Learn how to add new documentation pages to your project.
+  </Card>
+  <Card title="Import Content" icon="upload" href="#import-content">
+    Import existing documentation from other sources.
+  </Card>
+</Columns>
+
+<Expandable title="Page Creation Tips" default-open="false">
+  You follow these best practices when creating documentation pages:
+
+  - Use descriptive titles that clearly indicate page content
+  - Include table of contents for longer pages
+  - Add cross-references to related documentation
+  - Use consistent formatting throughout your project
+</Expandable>
+
+## Organizing Content
+
+You structure your documentation for easy navigation and discovery. Effective organization ensures users find information quickly.
+
+<Callout kind="info">Organize content by user journey rather than technical structure for better usability.</Callout>
+
+## Next Steps
+
+After completing the initial setup, you explore advanced features and customization options. The platform offers extensive capabilities for managing complex documentation needs.
+
+| Step | Action | Expected Outcome |
+|------|--------|------------------|
+| 1 | Add team members | Enable collaboration |
+| 2 | Configure permissions | Control access levels |
+| 3 | Set up integrations | Connect with external tools |
+| 4 | Customize branding | Match your organization |
+
+## Troubleshooting
+
+You resolve common issues that may arise during setup. Most problems have simple solutions.
+
+<ExpandableGroup>
+  <Expandable title="Login Issues" default-open="false">
+    If you cannot log in, check your email for verification and ensure your password is correct.
+  </Expandable>
+  <Expandable title="Project Creation Errors" default-open="false">
+    Verify you have sufficient permissions and that project names are unique within your account.
+  </Expandable>
+</ExpandableGroup>
